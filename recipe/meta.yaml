@@ -1,5 +1,5 @@
 {% set name = "elastic-transport" %}
-{% set version = "9.4.3" %}
+{% set version = "9.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: f38bf3e99cd6c572304350edffa69635be681e26f159fc686208122acd9616fa
+  sha256: 94a2896b4447d5e54867854441d35d19ee927e6979404980d631dd8151d201a6
 
 build:
   noarch: python
